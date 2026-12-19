@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy - neurodevgen-stats</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6}</style></head>
+<body><h1>Privacy Policy</h1><p>Last updated: December 19, 2026</p>
+<h2>What data the app reads</h2><p>With your authorization via TikTok Login Kit, the app reads: basic profile info (open id, display name, avatar), profile info (bio, profile link, verification status), profile statistics (followers, following, likes, video count) and your public videos with their statistics (views, likes, comments, shares).</p>
+<h2>How data is used</h2><p>The data is used only to display statistics of your own account in a personal dashboard.</p>
+<h2>Storage</h2><p>Data and access tokens are stored locally on the owner's computer. They are not sold, shared with or transferred to third parties, and are not used for advertising.</p>
+<h2>Deletion</h2><p>You can revoke access at any time in TikTok settings (Security, Manage app permissions). Locally stored data can be deleted by the owner at any time.</p>
+<h2>Contact</h2><p>Questions: contact the owner via the TikTok account @neurodevgen.</p>
+<p><a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></p>
+</body></html>
